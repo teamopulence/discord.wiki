@@ -1,4 +1,4 @@
-# Team Opulence wiki
+### Team Opulence wiki
 
  Using automated PowerShell installer: https://github.com/teamopulence/discord/wiki/1.-Using-installer
  Manually installing dependencies: https://github.com/teamopulence/discord/wiki/2.-Installing-dependencies-manually
